@@ -1,0 +1,14 @@
+services:
+  cv-asistani:
+    build: .
+    image: cv-asistani:latest
+    container_name: cv-asistani
+    ports:
+      - "5000:5000"
+    env_file: .env
+    volumes:
+      - cv_data:/data
+    restart: unless-stopped
+
+volumes:
+  cv_data:

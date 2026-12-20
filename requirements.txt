@@ -1,0 +1,9 @@
+flask>=3.1,<4
+gunicorn>=23
+pymupdf>=2.2,<3
+requests>=2.32,<3
+beautifulsoup4>=4.13,<5
+pytesseract>=0.3.13
+pillow>=11
+numpy>=1.26
+opencv-python-headless>=4.9
